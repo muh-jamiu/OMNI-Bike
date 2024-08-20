@@ -7,7 +7,6 @@
 /storage/*.key
 /vendor
 /db
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -16,7 +15,6 @@ auth.json
 npm-debug.log
 yarn-error.log
 /.idea
-/.vscode
 /.github/workflows/staging-cicd.yml
 /.github/workflows/live-cicd.yml
 deploy.log
@@ -40,3 +38,4 @@ Dockerfile.nginx
 Docker-compose.yml
 public/logs/broken_pages_404.log
 public/logs/broken_pages_500.log
+config.bat
